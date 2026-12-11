@@ -1,80 +1,69 @@
-# ¡Hola! Soy Samuel 👋
+<div align="center">
 
-![programador](https://github.com/Samuel1390/Samuel1390/blob/main/public/programmer-dijital-art.png?raw=true)
+# Hi, I'm Samuel Nelo 👋
 
-<p align="center">
-  <a href="https://samuel-nelo-portfolio.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Visitar%20Sitio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
-  </a>
-  <a href="https://samuel-nelo-portfolio.vercel.app/#projects-section" target="_blank">
-    <img src="https://img.shields.io/badge/Proyectos-Ver%20Todos-38BDF8?style=for-the-badge&logo=github&logoColor=white" alt="Projects">
-  </a>
-</p>
+**AI & Front-End Engineer 💻**
 
----
+*Building modern web applications & exploring Machine Learning from first principles*
 
-### 💫 Sobre Mí
+[![Portfolio](https://img.shields.io/badge/Portfolio-samuel--nelo--portfolio.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://samuel-nelo-portfolio.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Samuel%20Nelo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuel-david-nelo-132632378/)
+[![Instagram](https://img.shields.io/badge/Instagram-@samuel__nelo.py-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/samuel_nelo.py/)
+[![Email](https://img.shields.io/badge/Email-snelo1390%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:snelo1390@gmail.com)
 
-Soy un **Desarrollador Front-End** apasionado por crear experiencias digitales que fusionen una estética impecable con una ingeniería de rendimiento robusta. Combino mis estudios en la **Universidad de Carabobo** (con un sólido dominio de matemáticas avanzadas como Cálculo Diferencial e Integral) con un constante aprendizaje autodidacta.
-
-* 🌍 Pais **Venezuela**.
-* 🗣️ **Inglés Intermedio (B1/B2)**: Dominio fluido para lectura y escritura. El 97% de mi código está escrito en inglés para facilitar el trabajo en equipos globales.
-* ⚡ **Dominio del framework **Next.js**: componentes de servidor, integracion de apis, características de optimización de rendimiento y route handlers/server functions.
+</div>
 
 ---
 
-### 🛠️ Tecnologías y Herramientas
+## 👨‍💻 About Me
 
-<p align="left">
-  <!-- Frontend -->
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind" />
-  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
-  <!-- Herramientas -->
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</p>
+I'm an **AI & Front-End Engineer** focused on building digital products where modern interface engineering meets artificial intelligence. After building a strong foundation in web development, my curiosity to understand complex systems from the inside out led me into Machine Learning—I don't just wire up APIs; I study the math, architectures, and code that power the models.
+
+- 🎓 Computer Science student at **Universidad de Carabobo**, combining university foundations (Differential & Integral Calculus, Discrete Mathematics) with rigorous self-study of official docs and AI research papers.
+- 🧠 Currently building & documenting custom LLM architectures from scratch (follow the journey on [`@samuel_nelo.py`](https://www.instagram.com/samuel_nelo.py/)).
+- 🌐 Explore live demos and full project breakdowns on my portfolio: **[samuel-nelo-portfolio.vercel.app](https://samuel-nelo-portfolio.vercel.app)**
 
 ---
 
-### 🚀 Proyectos Destacados
+## 🚀 Featured Projects
 
-#### 📱 [Quick App](https://github.com/Samuel1390/quick-app) | [Ver En Vivo](https://quick-app-rosy.vercel.app)
-> Herramienta analítica de rendimiento web. Permite diagnosticar en detalle la velocidad de carga, rendimiento y aspectos clave de optimización de cualquier URL.
-* **Tech Stack:** `Next.js`, `TypeScript`, `React`, `Tailwind CSS`, `Lighthouse Metrics`
-* ![Quick App Badge](https://img.shields.io/badge/Status-Producción-success?style=flat-square)
-
-#### 🤖 [Segment AI](https://github.com/Samuel1390/segment-ai) | [Ver En Vivo](https://segment-ai-pi.vercel.app)
-> Asistente de IA especializado en la enseñanza de ciencias de educación superior (computación, matemática, física, química). Cuenta con una arquitectura personalizada estilo SDK ligero para orquestar y alternar en tiempo real entre múltiples modelos (Gemini, GPT, Llama) reteniendo el historial completo.
-* **Tech Stack:** `Next.js`, `TypeScript`, `React`, `AI Multi-Model Orchestration`
-* ![Segment AI Badge](https://img.shields.io/badge/Status-IA%20Integrada-blue?style=flat-square)
-
-#### ❄️ [Snow Animations](https://github.com/Samuel1390/snow-animations) | [Ver En Vivo](https://snow-animations.vercel.app)
-> Biblioteca open-source interactiva de animaciones CSS listas para copiar, pegar y dar vida a cualquier interfaz. Proyecto diseñado para fomentar y recibir colaboraciones de la comunidad.
-* **Tech Stack:** `Next.js`, `TypeScript`, `React`, `CSS3 Custom Animations`
-* ![Snow Animations Badge](https://img.shields.io/badge/Contributions-Abierto%20a%20PRs-orange?style=flat-square)
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Kyle** | Spanish autoregressive LLM (~209M parameters) built and trained from scratch in PyTorch using a modernized GPT-2 architecture (SwiGLU, Pre-LayerNorm, FlashAttention) over 200M tokens. | Python, PyTorch, Transformers | [Code](https://github.com/Samuel1390/kyle_gpt2like_transformer) |
+| **Segment** | AI assistant specialized in higher-education sciences (computing, math, physics, biology, engineering, chemistry) with a custom generic chat orchestration layer across GPT, Gemini, and Llama. | Next.js, TypeScript, React, Tailwind CSS | [Live Demo](https://segment-ai-pi.vercel.app) · [Code](https://github.com/Samuel1390/segment-ai) |
+| **Snow Beats** | Local music and multimedia player app for mobile and web with dark UI, local SQLite media library, and background playback. | React Native, Expo, TypeScript, SQLite | [Live Demo](https://snow-beats.vercel.app/) · [Code](https://github.com/Samuel1390/snow-beats) |
+| **Snow Animations** | Ready-to-use CSS animation library built in Next.js + TypeScript, open to community contributions. | Next.js, TypeScript, React, Tailwind CSS, CSS3 | [Live Demo](https://snow-animations.vercel.app) · [Code](https://github.com/Samuel1390/snow-animations) |
 
 ---
 
-### 🧠 Filosofía de Desarrollo: El Enfoque IA + Humano
+## 🛠️ Tech Stack
 
-Creo firmemente en la orquestación inteligente de herramientas tecnológicas sin perder el criterio de ingeniería:
+### AI & Machine Learning
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 
-| 🤖 El rol de la IA (Mi acelerador) | 👨‍💻 Mi rol como Programador (El filtro) |
-| :--- | :--- |
-| Escribe estructuras base de código rápido. | **Control de calidad:** Decido qué entra al proyecto basándome en robustez y seguridad. |
-| Automatiza y crea tests unitarios ágiles. | **Lo que necesita el usuario final:** Busco siempre un equilibrio entre robustez y flexibilidad, entre estética y rendimiento. |
-| Recibe contexto y ejecuta acciones. | **Arquitectura y Escalabilidad**: Diseño la lógica del software a largo plazo y la orquestación de múltiples herramientas o modelos de inteligencia artificial. |
+### Front-End & Mobile
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+### Tools & Data
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 ---
 
-### 📬 Conectemos
+## 📫 Contact
 
-* 🌐 **Sitio Web Personal:** [samuel-nelo-portfolio.vercel.app](https://samuel-nelo-portfolio.vercel.app)
-* ✉️ **¡Escríbeme!** Puedes contactarme vía Whatsapp +58 4125053991 o a través mi correo: snelo1390@gmail.com.
----
+- **Portfolio:** [https://samuel-nelo-portfolio.vercel.app](https://samuel-nelo-portfolio.vercel.app)
+- **Email:** [snelo1390@gmail.com](mailto:snelo1390@gmail.com)
+- **LinkedIn:** [Samuel Nelo](https://www.linkedin.com/in/samuel-david-nelo-132632378/)
+- **Instagram:** [@samuel_nelo.py](https://www.instagram.com/samuel_nelo.py/)
